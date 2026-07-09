@@ -1,16 +1,679 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
-    />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title><%= htmlWebpackPlugin.options.title %></title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CPS</title>
   </head>
   <body>
-    <img src="./img/webpack.svg" alt="Webpack Logo" width="200px" />
-    <h3>Welcome to Webpack 4 starter </h3>
+    <div class="main-wrapper">
+      <div class="menu-overlay"></div>
+      <aside class="menu">
+        <div>
+          <div class="header header--menu">
+            <div class="header__menu-block">
+              <button class="button button--close-menu">
+                <svg class="button__svg" width="40px" height="40px">
+                  <use href="icons/sprite.svg#icon-close"></use>
+                </svg>
+              </button>
+              <div class="header__logo-menu">
+                <a href="">
+                  <svg width="96px" height="50px">
+                    <use href="icons/sprite.svg#icon-logo"></use>
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <button class="button">
+              <svg class="button__svg" width="40px" height="40px">
+                <use href="icons/sprite.svg#icon-search"></use>
+              </svg>
+            </button>
+          </div>
+          <nav>
+            <ul>
+              <li class="menu__item"
+                ><a class="menu__link" href="#">Ремонт техники</a></li
+              >
+              <li class="menu__item"
+                ><a class="menu__link" href="#">Услуги и сервисы</a></li
+              >
+              <li class="menu__item"
+                ><a class="menu__link" href="#">Корпоративным клиентам</a></li
+              >
+              <li class="menu__item"
+                ><a class="menu__link" href="#">Продавцам техники</a></li
+              >
+              <li class="menu__item"
+                ><a class="menu__link" href="#">Партнерам</a></li
+              >
+              <li class="menu__item"
+                ><a class="menu__link" href="#">Производителям</a></li
+              >
+              <li class="menu__item"
+                ><a class="menu__link" href="#">Наши сервисные центры</a></li
+              >
+              <li class="menu__item"
+                ><a class="menu__link" href="#">Контакт</a></li
+              >
+            </ul>
+          </nav>
+        </div>
+        <div>
+          <div class="contacts-block">
+            <div class="social-block social-block--menu">
+              <button class="button button__call">
+                <svg class="button__svg" width="40px" height="40px">
+                  <use href="icons/sprite.svg#icon-call"></use>
+                </svg>
+              </button>
+              <button class="button button__chat">
+                <svg class="button__svg" width="40px" height="40px">
+                  <use href="icons/sprite.svg#icon-chat"></use>
+                </svg>
+              </button>
+              <button class="button">
+                <svg class="button__svg" width="40px" height="40px">
+                  <use href="icons/sprite.svg#icon-profile"></use>
+                </svg>
+              </button>
+            </div>
+            <span class="mail">mail@cps.com</span>
+            <span class="tell">8 800 890 8900</span>
+          </div>
+          <div class="lang-block">
+            <button class="lang-block__button lang-block__button--active"
+              >RU</button
+            >
+            <button class="lang-block__button">EN</button>
+            <button class="lang-block__button">CH</button>
+          </div>
+        </div>
+      </aside>
+      <div>
+        <header class="header">
+          <div class="header__burger-block">
+            <button class="button button--open-menu">
+              <svg class="button__svg" width="40px" height="40px">
+                <use href="icons/sprite.svg#icon-burger"></use>
+              </svg>
+            </button>
+            <div class="header__logo">
+              <a href="">
+                <svg width="96px" height="50px">
+                  <use href="icons/sprite.svg#icon-logo"></use>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="header__actions-wrapper">
+            <div class="social-block social-block--header social-block--mobile">
+              <button class="button button__call">
+                <svg class="button__svg" width="40px" height="40px">
+                  <use href="icons/sprite.svg#icon-call"></use>
+                </svg>
+              </button>
+              <button class="button button__chat">
+                <svg class="button__svg" width="40px" height="40px">
+                  <use href="icons/sprite.svg#icon-chat"></use>
+                </svg>
+              </button>
+              <button class="button">
+                <svg class="button__svg" width="40px" height="40px">
+                  <use href="icons/sprite.svg#icon-profile"></use>
+                </svg>
+              </button>
+            </div>
+            <div class="header__technical-block">
+              <button class="button button--in-main">
+                <span class="button__description">Оставить заявку</span>
+                <svg class="button__svg" width="40px" height="40px">
+                  <use href="icons/sprite.svg#icon-repair"></use>
+                </svg>
+              </button>
+              <button class="button button--in-main">
+                <span class="button__description">Статус ремонта</span>
+                <svg class="button__svg" width="40px" height="40px">
+                  <use href="icons/sprite.svg#icon-checkstatus"></use>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </header>
+        <main class="main">
+          <h1 class="title">Услуги и сервисы</h1>
+          <ul class="slide-menu">
+            <li class="slide-menu__item"
+              ><a href="">Ремонтируемые бренды</a></li
+            >
+            <li class="slide-menu__item"
+              ><a href="">Ремонтируемые устрой</a></li
+            >
+            <li class="slide-menu__item"><a href="">Цены на услуги</a></li>
+            <li class="slide-menu__item"
+              ><a href="">Адреса сервисных центров</a></li
+            >
+            <li class="slide-menu__item"><a href="">Специальные цены</a></li>
+            <li class="slide-menu__item"><a href="">Отзывы</a></li>
+          </ul>
+          <section class="content">
+            <div class="content__flex">
+              <div class="content__wrapper">
+                <div class="content__description">
+                  <p class="content__description-first"
+                    >Мы являемся авторизованным сервисным центром по ремонту
+                    техники Dell. Только у нас вы можете отремонтировать свой
+                    ноутбук Dell с официальной гарантией производителя.
+                  </p>
+                  <p class="content__description-second">
+                    Мы успешно работаем с 1992 года и заслужили репутацию
+                    надежного партнера, что подтверждает большое количество
+                    постоянных клиентов. Мы гордимся тем, что к нам обращаются
+                    по рекомендациям и, в свою очередь, советуют нас родным и
+                    близким.
+                  </p>
+                </div>
+                <button class="content__button content__button--expand">
+                  <svg width="24px" height="24px">
+                    <use href="icons/sprite.svg#icon-expand"></use>
+                  </svg>
+                  Читать далее
+                </button>
+                <button class="content__button content__button--narrow">
+                  <svg width="24px" height="24px">
+                    <use href="icons/sprite.svg#icon-narrow"></use>
+                  </svg>
+                  Скрыть
+                </button>
+              </div>
+              <div class="content__picture">
+                <img
+                  src="./img/mg3223.jpg"
+                  alt="Логотип CPS "
+                  class="card__img"
+                />
+              </div>
+            </div>
+            <section class="services">
+              <h2 class="block-name__title"
+                >Ремонт техники различных брендов</h2
+              >
+              <div class="swiper swiper-container services-slider">
+                <ul class="swiper-wrapper swiper-wrapper-flex">
+                  <li class="swiper-slide service-card">
+                    <img src="icons/brands/lenovo.svg" alt="Lenovo" />
+                    <a href="#">
+                      <svg width="40px" height="40px">
+                        <use href="icons/sprite.svg#icon-arrow-right"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="swiper-slide service-card">
+                    <img src="icons/brands/acer.svg" alt="Acer" />
+                    <a href="#">
+                      <svg width="40px" height="40px">
+                        <use href="icons/sprite.svg#icon-arrow-right"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="swiper-slide service-card">
+                    <img src="icons/brands/apple.svg" alt="Apple" />
+                    <a href="#">
+                      <svg width="40px" height="40px">
+                        <use href="icons/sprite.svg#icon-arrow-right"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="swiper-slide service-card">
+                    <img src="icons/brands/bosch.svg" alt="Bosch" />
+                    <a href="#">
+                      <svg width="40px" height="40px">
+                        <use href="icons/sprite.svg#icon-arrow-right"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="swiper-slide service-card">
+                    <img src="icons/brands/hp.svg" alt="HP" />
+                    <a href="#">
+                      <svg width="40px" height="40px">
+                        <use href="icons/sprite.svg#icon-arrow-right"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="swiper-slide service-card">
+                    <img src="icons/brands/samsung.svg" alt="Samsung" />
+                    <a href="#">
+                      <svg width="40px" height="40px">
+                        <use href="icons/sprite.svg#icon-arrow-right"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="swiper-slide service-card">
+                    <img src="icons/brands/sony.svg" alt="Sony" />
+                    <a href="#">
+                      <svg width="40px" height="40px">
+                        <use href="icons/sprite.svg#icon-arrow-right"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="swiper-slide service-card">
+                    <img src="icons/brands/view-sonic.svg" alt="View-Sonic" />
+                    <a href="#">
+                      <svg width="40px" height="40px">
+                        <use href="icons/sprite.svg#icon-arrow-right"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="swiper-slide service-card">
+                    <img src="icons/brands/hp.svg" alt="HP" />
+                    <a href="#">
+                      <svg width="40px" height="40px">
+                        <use href="icons/sprite.svg#icon-arrow-right"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="swiper-slide service-card">
+                    <img src="icons/brands/acer.svg" alt="Acer" />
+                    <a href="#">
+                      <svg width="40px" height="40px">
+                        <use href="icons/sprite.svg#icon-arrow-right"></use>
+                      </svg>
+                    </a>
+                  </li>
+                </ul>
+
+                <div class="swiper-pagination"></div>
+              </div>
+              <button class="content__button content__button--swiper-expand">
+                <svg width="24px" height="24px">
+                  <use href="icons/sprite.svg#icon-expand"></use>
+                </svg>
+                Показать все
+              </button>
+              <button class="content__button content__button--swiper-narrow">
+                <svg width="24px" height="24px">
+                  <use href="icons/sprite.svg#icon-narrow"></use>
+                </svg>
+                Скрыть
+              </button>
+            </section>
+            <section class="services">
+              <h2 class="block-name__title">Ремонт различных видов техники</h2>
+              <div class="swiper swiper-container services-slider">
+                <ul class="swiper-wrapper swiper-wrapper-flex repair-block">
+                  <li class="swiper-slide service-card service-card--big">
+                    <span class="service-card__title">Ремонт ноутбуков</span>
+                    <a href="#" class="service-card__link">
+                      <svg width="40px" height="40px">
+                        <use href="icons/sprite.svg#icon-arrow-right"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="swiper-slide service-card service-card--big">
+                    <span class="service-card__title">Ремонт планшетов</span>
+                    <a href="#" class="service-card__link">
+                      <svg width="40px" height="40px">
+                        <use href="icons/sprite.svg#icon-arrow-right"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="swiper-slide service-card service-card--big">
+                    <span class="service-card__title">Ремонт ПК</span>
+                    <a href="#" class="service-card__link">
+                      <svg width="40px" height="40px">
+                        <use href="icons/sprite.svg#icon-arrow-right"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="swiper-slide service-card service-card--big">
+                    <span class="service-card__title">Ремонт мониторов</span>
+                    <a href="#" class="service-card__link">
+                      <svg width="40px" height="40px">
+                        <use href="icons/sprite.svg#icon-arrow-right"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="swiper-slide service-card service-card--big">
+                    <span class="service-card__title">Ремонт мониторов</span>
+                    <a href="#" class="service-card__link">
+                      <svg width="40px" height="40px">
+                        <use href="icons/sprite.svg#icon-arrow-right"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="swiper-slide service-card service-card--big">
+                    <span class="service-card__title">Ремонт мониторов</span>
+                    <a href="#" class="service-card__link">
+                      <svg width="40px" height="40px">
+                        <use href="icons/sprite.svg#icon-arrow-right"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="swiper-slide service-card service-card--big">
+                    <span class="service-card__title">Ремонт мониторов</span>
+                    <a href="#" class="service-card__link">
+                      <svg width="40px" height="40px">
+                        <use href="icons/sprite.svg#icon-arrow-right"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="swiper-slide service-card service-card--big">
+                    <span class="service-card__title">Ремонт мониторов</span>
+                    <a href="#" class="service-card__link">
+                      <svg width="40px" height="40px">
+                        <use href="icons/sprite.svg#icon-arrow-right"></use>
+                      </svg>
+                    </a>
+                  </li>
+
+                  <li class="swiper-slide service-card service-card--big">
+                    <span class="service-card__title">Ремонт мониторов</span>
+                    <a href="#" class="service-card__link">
+                      <svg width="40px" height="40px">
+                        <use href="icons/sprite.svg#icon-arrow-right"></use>
+                      </svg>
+                    </a>
+                  </li>
+                </ul>
+
+                <div class="swiper-pagination"></div>
+              </div>
+              <button
+                class="content__button content__button--swiper-expand content__button--expand-repair"
+              >
+                <svg width="24px" height="24px">
+                  <use href="icons/sprite.svg#icon-expand"></use>
+                </svg>
+                Показать все
+              </button>
+              <button
+                class="content__button content__button--swiper-narrow content__button--narrow-repair"
+              >
+                <svg width="24px" height="24px">
+                  <use href="icons/sprite.svg#icon-narrow"></use>
+                </svg>
+                Скрыть
+              </button>
+            </section>
+            <section class="services">
+              <h2 class="block-name__title">Цены на услуги</h2>
+              <div class="swiper swiper-container services-slider">
+                <div class="price-table__header">
+                  <span class="price-table__col">Ремонтные услуги</span>
+                  <span class="price-table__col">Цена</span>
+                  <span class="price-table__col">Срок</span>
+                </div>
+                <ul
+                  class="swiper-wrapper swiper-wrapper-flex swiper-height-auto"
+                >
+                  <li class="swiper-slide price-card">
+                    <div>
+                      <p class="price-card__label price-card--paragraph"
+                        >Ремонтные услуги</p
+                      >
+                      <h3 class="price-card__title"
+                        >Тестирование с выдачей технического заключения</h3
+                      >
+                    </div>
+
+                    <dl class="price-card__params">
+                      <div class="price-card__param">
+                        <dt class="price-card__label">Цена</dt>
+                        <dd class="price-card__value">Бесплатно</dd>
+                      </div>
+                      <div class="price-card__flex-block">
+                        <div class="price-card__param">
+                          <dt class="price-card__label">Срок</dt>
+                          <dd class="price-card__value">30–120 мин</dd>
+                        </div>
+                        <a href="#" class="price-card__link">
+                          <svg width="119px" height="32px">
+                            <use href="icons/sprite.svg#icon-order"></use>
+                          </svg>
+                        </a>
+                      </div>
+                    </dl>
+                  </li>
+
+                  <li class="swiper-slide price-card">
+                    <div>
+                      <p class="price-card__label price-card--paragraph"
+                        >Ремонтные услуги</p
+                      >
+                      <h3 class="price-card__title"
+                        >Замена программного обеспечения</h3
+                      >
+                    </div>
+
+                    <dl class="price-card__params">
+                      <div class="price-card__param">
+                        <dt class="price-card__label">Цена</dt>
+                        <dd class="price-card__value">1000р</dd>
+                      </div>
+                      <div class="price-card__flex-block">
+                        <div class="price-card__param">
+                          <dt class="price-card__label">Срок</dt>
+                          <dd class="price-card__value">30–120 мин</dd>
+                        </div>
+                        <a href="#" class="price-card__link">
+                          <svg width="119px" height="32px">
+                            <use href="icons/sprite.svg#icon-order"></use>
+                          </svg>
+                        </a>
+                      </div>
+                    </dl>
+                  </li>
+
+                  <li class="swiper-slide price-card">
+                    <div>
+                      <p class="price-card__label price-card--paragraph"
+                        >Ремонтные услуги</p
+                      >
+                      <h3 class="price-card__title"
+                        >Замена полифонического динамика</h3
+                      >
+                    </div>
+
+                    <dl class="price-card__params">
+                      <div class="price-card__param">
+                        <dt class="price-card__label">Цена</dt>
+                        <dd class="price-card__value">2000р</dd>
+                      </div>
+                      <div class="price-card__flex-block">
+                        <div class="price-card__param">
+                          <dt class="price-card__label">Срок</dt>
+                          <dd class="price-card__value">30–120 мин</dd>
+                        </div>
+                        <a href="#" class="price-card__link">
+                          <svg width="119px" height="32px">
+                            <use href="icons/sprite.svg#icon-order"></use>
+                          </svg>
+                        </a>
+                      </div>
+                    </dl>
+                  </li>
+
+                  <li class="swiper-slide price-card">
+                    <div>
+                      <p class="price-card__label price-card--paragraph"
+                        >Ремонтные услуги</p
+                      >
+                      <h3 class="price-card__title">Замена дисплея</h3>
+                    </div>
+
+                    <dl class="price-card__params">
+                      <div class="price-card__param">
+                        <dt class="price-card__label">Цена</dt>
+                        <dd class="price-card__value">3000р</dd>
+                      </div>
+                      <div class="price-card__flex-block">
+                        <div class="price-card__param">
+                          <dt class="price-card__label">Срок</dt>
+                          <dd class="price-card__value">30–120 мин</dd>
+                        </div>
+                        <a href="#" class="price-card__link">
+                          <svg width="119px" height="32px">
+                            <use href="icons/sprite.svg#icon-order"></use>
+                          </svg>
+                        </a>
+                      </div>
+                    </dl>
+                  </li>
+
+                  <li class="swiper-slide price-card">
+                    <div>
+                      <p class="price-card__label price-card--paragraph"
+                        >Ремонтные услуги</p
+                      >
+                      <h3 class="price-card__title"
+                        >Тестирование с выдачей технического заключения</h3
+                      >
+                    </div>
+
+                    <dl class="price-card__params">
+                      <div class="price-card__param">
+                        <dt class="price-card__label">Цена</dt>
+                        <dd class="price-card__value">Бесплатно</dd>
+                      </div>
+                      <div class="price-card__flex-block">
+                        <div class="price-card__param">
+                          <dt class="price-card__label">Срок</dt>
+                          <dd class="price-card__value">30–120 мин</dd>
+                        </div>
+                        <a href="#" class="price-card__link">
+                          <svg width="119px" height="32px">
+                            <use href="icons/sprite.svg#icon-order"></use>
+                          </svg>
+                        </a>
+                      </div>
+                    </dl>
+                  </li>
+                </ul>
+                <div class="swiper-pagination"></div>
+              </div>
+            </section>
+
+            <section class="commercial-offer">
+              <p class="commercial-offer__text">
+                Все цены указаны с учетом НДС. Стоимость ремонта указана на
+                единичную услугу. Для получения коммерческого предложения на
+                постоянное обслуживание, оставьте заявку.
+              </p>
+              <a href="#" class="commercial-offer__link"
+                >Получить коммерческое предложение
+                <svg width="24px" height="24px">
+                  <use href="icons/sprite.svg#icon-more"></use>
+                </svg>
+              </a>
+            </section>
+          </section>
+        </main>
+        <footer class="footer">
+          <div class="footer__copyright">
+            © 2019 CPS
+            <br />
+            Разработано командой Apesong
+          </div>
+
+          <div class="footer__privacy"> Политика конфиденциальности </div>
+
+          <div class="footer__disclaimer">
+            Информация, размещенная на данной странице, не является публичной
+            офертой
+          </div>
+        </footer>
+      </div>
+    </div>
+    <div class="feedback-overlay"></div>
+    <section class="feedback">
+      <button class="button feedback__button-close">
+        <svg class="button__svg" width="40px" height="40px">
+          <use href="icons/sprite.svg#icon-close"></use>
+        </svg>
+      </button>
+
+      <form>
+        <h1 class="title title--feedback">Обратная связь</h1>
+        <input type="text" placeholder="Имя" class="feedback__input" />
+        <input type="tel" placeholder="Телефон" class="feedback__input" />
+        <input
+          type="email"
+          placeholder="Электронная почта"
+          class="feedback__input"
+        />
+        <textarea class="feedback__input"></textarea>
+        <p class="feedback__disclaimer">
+          Нажимая "отправить", вы даете согласие на
+          <a href="#" class="feedback__link">обработку персональных данных</a>
+          и соглашаетесь с нашей
+          <a href="#" class="feedback__link">политикой конфиденциальности</a>
+        </p>
+        <button
+          type="submit"
+          class="feedback__submit"
+          aria-label="Отправить форму"
+        >
+          <svg
+            class="button__svg"
+            width="136px"
+            height="32px"
+            aria-hidden="true"
+          >
+            <use href="icons/sprite.svg#icon-send"></use>
+          </svg>
+        </button>
+      </form>
+    </section>
+    <div class="request-call-overlay"></div>
+    <section class="feedback request-call">
+      <button class="button request-call__button-close">
+        <svg class="button__svg" width="40px" height="40px">
+          <use href="icons/sprite.svg#icon-close"></use>
+        </svg>
+      </button>
+
+      <form>
+        <h1 class="title title--feedback">Заказать звонок</h1>
+        <input type="tel" placeholder="Телефон" class="feedback__input" />
+
+        <p class="feedback__disclaimer">
+          Нажимая "отправить", вы даете согласие на
+          <a href="#" class="feedback__link">обработку персональных данных</a>
+          и соглашаетесь с нашей
+          <a href="#" class="feedback__link">политикой конфиденциальности</a>
+        </p>
+        <button
+          type="submit"
+          class="feedback__submit"
+          aria-label="Отправить форму"
+        >
+          <svg
+            class="button__svg"
+            width="136px"
+            height="32px"
+            aria-hidden="true"
+          >
+            <use href="icons/sprite.svg#icon-send"></use>
+          </svg>
+        </button>
+      </form>
+    </section>
   </body>
 </html>
